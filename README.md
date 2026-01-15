@@ -48,4 +48,5 @@ Ensure you have the following installed:
 ### 2. Clone the Repository
 ```bash
 git clone [https://github.com/yourusername/finsight-ai.git](https://github.com/yourusername/finsight-ai.git)
+
 cd finsight-ai
